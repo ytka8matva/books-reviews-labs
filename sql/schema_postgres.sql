@@ -1,0 +1,2 @@
+﻿CREATE TABLE books(id TEXT PRIMARY KEY, title TEXT);
+CREATE TABLE reviews(id BIGSERIAL PRIMARY KEY, book TEXT NOT NULL REFERENCES books(id), published DATE NOT NULL, score SMALLINT CHECK(score BETWEEN 1 AND 5), length INTEGER, votes INTEGER, useful INTEGER, price REAL);

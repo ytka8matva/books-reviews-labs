@@ -8,3 +8,10 @@ models/
 .venv/
 __pycache__/
 .pytest_cache/
+figures/tests.txt
+db.py
+*.sqlite
+*.db-journal
+.vscode/settings.json
+.ipynb_checkpoints/
+plots/
